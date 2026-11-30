@@ -17,7 +17,6 @@ const singleReportPath = reportsPath.path(':name')
 export default {
   people: {
     oasys: {
-      sections: oasysPath.path('sections'),
       riskToSelf: oasysPath.path('risk-to-self'),
       rosh: oasysPath.path('rosh'),
     },
