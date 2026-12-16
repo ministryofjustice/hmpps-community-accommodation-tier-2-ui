@@ -35,7 +35,7 @@ const getMojFilters = require('@ministryofjustice/frontend/moj/filters/all')
 
 const production = process.env.NODE_ENV === 'production'
 
-export default function nunjucksSetup(app: express.Express, path: pathModule.PlatformPath): void {
+export default function nunjucksSetup(app: express.Express, path: Pick<typeof pathModule, 'join'>): void {
   app.set('view engine', 'njk')
 
   app.locals.asset_path = '/assets/'

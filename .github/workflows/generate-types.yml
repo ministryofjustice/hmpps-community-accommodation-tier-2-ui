@@ -30,6 +30,9 @@ jobs:
           node-version-file: '.node-version'
           cache: 'npm'
 
+      - name: Install npm 12
+        run: npm install -g npm@12
+
       - name: Generate Token
         uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3
         id: generate-token
