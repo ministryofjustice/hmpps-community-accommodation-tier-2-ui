@@ -42,8 +42,8 @@
     "setup": "npm ci && hmpps-npm-script-run-allowlist"
   },
   "engines": {
-    "node": "^24.15.0",
-    "npm": "^11.0.0"
+    "node": "^26",
+    "npm": "^12"
   },
   "jest": {
     "preset": "ts-jest",
@@ -176,8 +176,8 @@
   "devDependencies": {
     "@faker-js/faker": "^10.6.0",
     "@golevelup/ts-jest": "^0.5.0",
-    "@ministryofjustice/eslint-config-hmpps": "1.0.2",
-    "@ministryofjustice/hmpps-npm-script-allowlist": "0.0.3",
+    "@ministryofjustice/eslint-config-hmpps": "1.0.4",
+    "@ministryofjustice/hmpps-npm-script-allowlist": "0.0.5",
     "@pact-foundation/pact": "^16.0.2",
     "@pactflow/openapi-pact-comparator": "^1.4.0",
     "@types/bunyan": "^1.8.8",
@@ -188,7 +188,7 @@
     "@types/http-errors": "^2.0.1",
     "@types/jest": "^29.5.0",
     "@types/jsonwebtoken": "^9.0.1",
-    "@types/node": "^24.13.5",
+    "@types/node": "^26.6.11",
     "@types/nunjucks": "^3.2.2",
     "@types/passport": "^1.0.12",
     "@types/passport-oauth2": "^1.4.12",
